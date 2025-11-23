@@ -1,0 +1,442 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    text-decoration: none;
+}
+
+:root{
+    --bgColor : #080e1c;
+    --TextWhite : #fff;
+}
+
+.white-theme{
+    --bgColor : #fff;
+    --TextWhite : #080e1c;
+}
+
+/* ================= GLOBAL SECTION SETTINGS ================= */
+
+.section {
+    display: none;
+}
+
+.section.active {
+    display: block;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+    background: var(--bgColor);
+    height: 100vh;
+    overflow: hidden;
+}
+
+.hero header nav{
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100px;
+}
+
+.hero header nav .logo{
+    color: var(--TextWhite);
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.hero header nav .logo span{
+    color: #23a3fe;
+}
+
+.hero header nav .nav-links a{
+    color: var(--TextWhite);
+    margin: 0 30px;
+    transition: 0.3s;
+}
+
+.hero header nav .nav-links a:hover{
+    color: #23a3fe;
+}
+
+.hero header nav .btn-mode {
+    position: absolute;
+    top: 30px;
+    right: 20px;
+    font-size: 25px;
+    cursor: pointer;
+    color: var(--TextWhite);
+}
+
+
+.hero .contanier{
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: end;
+    height: calc(100vh - 100px);
+    position: relative;
+}
+
+.hero .contanier .div-text{
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 50%;
+}
+
+.hero .contanier .div-img{
+    position: absolute;
+    width: 30%;
+    top: 20%;
+    margin-right: 50px;
+}
+
+.hero .contanier .div-img img{
+    width: 100%;
+}
+
+.hero .contanier .div-text h4{
+    color: #888;
+    font-size: 30px;
+}
+
+.hero .contanier .div-text h1{
+    color: var(--TextWhite);
+    font-size: 60px;
+    margin: 15px 0 10px;
+}
+
+.hero .contanier .div-text span{
+    color: #23a3fe;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.hero .contanier .div-text p{
+    color: var(--TextWhite);
+    line-height: 1.8;
+    margin: 20px 0 40px;
+    font-size: 20px;
+}
+
+.social-icon{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-180%);
+    right: -50px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.social-icon a{
+    color: #23a3fe;
+    font-size: 25px;
+}
+
+.social-icon a:hover{
+    transform: scale(1.8);
+}
+
+
+/* ================= ABOUT ================= */
+
+.about{
+    background: var(--bgColor);
+    padding: 100px 0;
+    min-height: 100vh;
+}
+
+.about .container{
+    width: 80%;
+    margin: auto;
+}
+
+.about h2{
+    color: #23a3fe;
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+
+.about p{
+    color: var(--TextWhite);
+    line-height: 1.9;
+    font-size: 20px;
+}
+.back-btn {
+    background-color: blue; /* لون الخلفية الأزرق */
+    color: white;           /* لون الكتابة الأبيض */
+    padding: 15px 30px;     /* مساحة padding */
+    border: none;           /* إزالة الحدود */
+    border-radius: 5px;     /* زوايا دائرية */
+    font-size: 18px;        /* حجم الخط */
+    cursor: pointer;        /* تغيير المؤشر عند التحويم */
+    display: block;         /* تجعل الزر يظهر في سطر جديد */
+    margin: 20px auto;     /* تحديد الهوامش لجعله في المنتصف */
+    text-align: center;     /* توسيط النص */
+    transition: background-color 0.3s; /* تأثير انتقال */
+}
+
+.back-btn:hover {
+    background-color: darkblue; /* لون أغمق عند التحويم */
+}
+
+/* تغيير لون الزر عند استخدام الوضع الداكن */
+body.white-theme .back-btn {
+    background-color: blue; /* لون الخلفية الأزرق */
+    color: white;           /* لون الكتابة الأبيض */
+}
+
+body.white-theme .back-btn:hover {
+    background-color: darkblue; /* لون أغمق عند التحويم */
+}
+
+/* تغيير لون الزر عند استخدام الوضع المظلم */
+body:not(.white-theme) .back-btn {
+    background-color: lightgray; /* لون الخلفية للوضه المظلم */
+    color: black;                /* لون الكتابة في الوضع المظلم */
+}
+
+body:not(.white-theme) .back-btn:hover {
+    background-color: gray; /* لون أغمق عند التحويم في الوضع المظلم */
+}
+/* ================= SKILLS SECTION ================= */
+.skills {
+    background: var(--bgColor); /* نفس الخلفية العامة */
+    padding: 100px 0;
+    min-height: 100vh;
+}
+
+.skills .container {
+    width: 80%;
+    margin: auto;
+}
+
+.skills h2 {
+    color: #23a3fe; /* نفس لون عنوان About */
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+
+.skills p {
+    color: var(--TextWhite); /* يعتمد على الوضع داك/لايت */
+    line-height: 1.9;
+    font-size: 20px;
+}
+
+/* ================= BACK BUTTON ================= */
+.skills .back-btn {
+    background-color: blue; /* زر الوضع الفاتح */
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+    display: block;
+    margin: 20px auto;
+    text-align: center;
+    transition: background-color 0.3s;
+}
+
+.skills .back-btn:hover {
+    background-color: darkblue;
+}
+
+/* Dark Mode adjustments */
+body:not(.white-theme) .skills .back-btn {
+    background-color: lightgray;
+    color: black;
+}
+
+body:not(.white-theme) .skills .back-btn:hover {
+    background-color: gray;
+}
+/* ================= PORTFOLIO ================= */
+/* ================= PORTFOLIO SECTION ================= */
+.portfolio {
+    background: var(--bgColor); /* يعتمد على Dark/Light Mode */
+    padding: 100px 0;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* خط جميل ومنسق */
+}
+
+.portfolio .container {
+    width: 80%;
+    margin: auto;
+}
+
+.portfolio h2 {
+    color: #23a3fe; /* عنوان أزرق */
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+.portfolio p {
+    color: var(--TextWhite); /* يعتمد على Dark/Light Mode */
+    font-size: 20px;
+    line-height: 1.8;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+/* ================= PORTFOLIO ITEMS ================= */
+.portfolio-items {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.portfolio-item {
+    flex: 1 1 30%;
+    text-align: center;
+    margin-bottom: 30px;
+    transition: transform 0.3s;
+}
+
+.portfolio-item img {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3); /* ظل للصورة */
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.portfolio-item img:hover {
+    transform: scale(1.8);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+.portfolio-item p {
+    color: var(--TextWhite); /* يعتمد على Dark/Light Mode */
+    margin-top: 12px;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+/* ================= BACK BUTTON ================= */
+.portfolio .back-btn {
+    background-color: blue; /* Light Mode */
+    color: white;
+    padding: 15px 35px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    display: block;
+    margin: 40px auto 0 auto;
+    text-align: center;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.portfolio .back-btn:hover {
+    background-color: darkblue;
+    transform: scale(1.05);
+}
+
+/* Dark Mode adjustments for back button */
+body:not(.white-theme) .portfolio .back-btn {
+    background-color: lightgray;
+    color: black;
+}
+
+body:not(.white-theme) .portfolio .back-btn:hover {
+    background-color: gray;
+    transform: scale(5.5);
+}
+
+/* ===== CONTACT SECTION ===== */
+.contact {
+    padding: 80px 0;
+    background: #f8f9fc;
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.contact p {
+    font-size: 16px;
+    margin-bottom: 40px;
+    color: #555;
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.contact-item {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+}
+
+.contact-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+}
+
+.contact-item h3 {
+    margin-bottom: 8px;
+    color: #0077ff;
+    font-size: 20px;
+}
+
+.contact-item a {
+    color: #333;
+    text-decoration: none;
+    font-size: 16px;
+    word-break: break-all;
+}
+
+.contact-item a:hover {
+    color: #0077ff;
+}
+
+/* Back button style */
+.back-btn {
+    margin-top: 35px;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 8px;
+    background: #0077ff;
+    color: #fff;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    background: #005ccc;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (min-width: 768px) {
+    .contact-info {
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .contact-item {
+        width: 250px;
+    }
+}

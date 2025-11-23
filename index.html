@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <style>
+        body {
+            background-color: white;
+            color: black;
+        }
+
+        body.white-theme {
+            background-color: black;
+            color: white;
+        }
+
+        .back-btn {
+            background-color: blue;
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 5px;
+            font-size: 18px;
+            cursor: pointer;
+            display: block;
+            margin: 20px auto;
+            text-align: center;
+            transition: background-color 0.3s;
+        }
+
+        .back-btn:hover {
+            background-color: darkblue;
+        }
+
+        body:not(.white-theme) .back-btn {
+            background-color: lightgray;
+            color: black;
+        }
+
+        body:not(.white-theme) .back-btn:hover {
+            background-color: gray;
+        }
+    </style>
+</head>
+<body class="white-theme">
+
+    <section class="hero section" id="home">
+        <header>
+            <nav>
+                <a href="#" class="logo"><span>M.</span>Gamal</a>
+                <div class="nav-links">
+                    <a href="#home" class="nav-btn">Home</a>
+                    <a href="#about" class="nav-btn">About</a>
+                    <a href="#skills" class="nav-btn">Skills</a>
+                    <a href="#portfolio" class="nav-btn">Portfolio</a>
+                    <a href="#contact" class="nav-btn">Contact</a>
+                </div>
+                <span><i class="fa-solid fa-sun btn-mode"></i></span>
+            </nav>
+        </header>
+        <div class="contanier">
+            <div class="div-text">
+                <h4>Hello My Name Is</h4>
+                <h1>Mahmoud Gamal</h1>
+                <span>Data Engineer</span>
+                <br>
+                <p>I am a Data Engineer with experience in building and managing data pipelines,
+                working with big data technologies, and transforming data into meaningful insights 
+                to support business decisions.</p>
+            </div>
+            <div class="div-img">
+                <img src="gemy-removebg-preview.png" alt="">
+            <div class="social-icon">
+                <a href="https://www.facebook.com/share/19hQih2MFn/" target="_blank">
+                <i class="fa-brands fa-facebook-f"></i>
+             </a>
+
+              <a href="https://www.linkedin.com/in/mahmoudgamalsaad" target="_blank">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                     </a>
+
+                     <a href="https://github.com/mahmoudgml" target="_blank">
+                         <i class="fa-brands fa-github"></i>
+    </a>
+
+    <a href="https://wa.me/201556058302" target="_blank">
+        <i class="fa-brands fa-square-whatsapp"></i>
+    </a>
+</div>
+
+        </div>
+    </section>
+
+    <!-- ========== ABOUT SECTION ========== -->
+    <section class="about section" id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>
+                I am a Computer & Information Sciences student with a strong focus on 
+                <strong>BI & Data Engineering</strong>. I have experience in building scalable data pipelines 
+                using <strong>Hadoop, Spark, Airflow, and DBT</strong>. I am proficient in 
+                <strong>Docker, Git, and Linux</strong>, with a solid background in databases, 
+                data warehousing, distributed systems, and algorithms.  
+                I also develop analytics and dashboards with <strong>Power BI</strong> that turn 
+                information into real business value.
+            </p>
+            <button class="back-btn">Back to Home</button>
+        </div>
+    </section>
+
+    <!-- ========== SKILLS SECTION ========== -->
+    <section class="skills section" id="skills">
+        <div class="container">
+            <h2>My Skills</h2>
+            <p>
+                python , SQL , Airflow , Data warehouse , ETL , Power pi , Git , Docker , Bash script , Spark , Hadoop , DBT , Snowflake , Azura cloud . 
+            </p>
+            <button class="back-btn">Back to Home</button>
+        </div>
+    </section>
+
+    <!-- ========== SERVICES SECTION ========== -->
+    <section class="services section" id="services">
+        <div class="container">
+            <h2>My Services</h2>
+            <p>
+                Describe the services you offer as a Data Engineer, such as data analysis or machine learning.
+            </p>
+            <button class="back-btn">Back to Home</button>
+        </div>
+    </section>
+
+    <!-- ========== PORTFOLIO SECTION ========== -->
+   <section class="portfolio section" id="portfolio">
+    <div class="container">
+        <h2>My Portfolio</h2>
+        <p>
+          Welcome to my projects, take a look at my work!
+
+        </p>
+
+        <!-- Portfolio Items -->
+        <div class="portfolio-items">
+            <div class="portfolio-item">
+                <img src="WhatsApp Image 2025-11-14 at 14.41.16_b552f481.jpg" alt="Project 1">
+                <p>Charity Data Engineering Project Tags: Spark, Airflow, Databricks, Azur</p>
+            </div>
+            <div class="portfolio-item">
+                <img src="2.jpg" alt="Project 2">
+                <p>[Student Performance Data Pipeline Tags: Python, API, Airflow, Spark</p>
+            </div>
+            <div class="portfolio-item">
+                <img src="3.jpg" alt="Project 3">
+                <p>customer data pipeline Tags: SQL, Power BI, Python, Airflow</p>
+            </div>
+        </div>
+
+        <button class="back-btn">Back to Home</button>
+    </div>
+</section>
+
+
+ <!-- ========== CONTACT SECTION ========== -->
+<section class="contact section" id="contact">
+    <div class="container">
+        <h2>Contact Me</h2>
+        <p>Feel free to reach out through any of the following:</p>
+
+        <div class="contact-info">
+
+            <div class="contact-item">
+                <h3>WhatsApp</h3>
+                <a href="https://wa.me/201556058302" target="_blank">015 56058302</a>
+            </div>
+
+            <div class="contact-item">
+                <h3>Gmail</h3>
+                <a href="mailto:mahmoud23456123@gmail.com">mahmoud23456123@gmail.com</a>
+            </div>
+
+            <div class="contact-item">
+                <h3>LinkedIn</h3>
+                <a href="https://www.linkedin.com/in/mahmoudgamalsaad" target="_blank">
+                    linkedin.com/in/mahmoudgamalsaad
+                </a>
+            </div>
+
+        </div>
+
+        <button class="back-btn">Back to Home</button>
+    </div>
+</section>
+
+
+    <!-- ========== JAVASCRIPT ========== -->
+    <script>
+        /* ========== DARK MODE ========== */
+        var btnmode = document.querySelector(".btn-mode");
+        btnmode.onclick = function() {
+            document.body.classList.toggle("white-theme");
+        };
+
+        /* ========== SECTION SWITCHING ========== */
+        const navButtons = document.querySelectorAll(".nav-btn");
+        const sections = document.querySelectorAll(".section");
+
+        function showSection(id) {
+            sections.forEach(sec => sec.classList.remove("active"));
+            document.querySelector(id).classList.add("active");
+        }
+
+        navButtons.forEach(btn => {
+            btn.addEventListener("click", (e) => {
+                e.preventDefault();
+                const sectionID = btn.getAttribute("href");
+                showSection(sectionID);
+            });
+        });
+
+        // Show Hero on load
+        showSection("#home");
+
+        // Handle Back Button Click
+        const backButtons = document.querySelectorAll('.back-btn');
+        backButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                showSection("#home");
+            });
+        });
+    </script>
+
+</body>
+</html>
